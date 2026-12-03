@@ -253,3 +253,8 @@
 2026-11-18: HPL-7.3 covered.
 2026-11-18: HPL-7.4 covered.
 2026-11-18: HPL-7.5 covered.
+2026-12-03: PERF-7.4 covered.
+2026-12-03: PERF-7.5 covered.
+2026-12-03: PERF-7.6 covered.
+2026-12-03: PERF-7.7 covered.
+2026-12-03: PERF-7.8 covered.
