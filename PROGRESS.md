@@ -258,3 +258,8 @@
 2026-12-03: PERF-7.6 covered.
 2026-12-03: PERF-7.7 covered.
 2026-12-03: PERF-7.8 covered.
+2026-12-04: GPU-8.7 covered.
+2026-12-04: GPU-8.8 covered.
+2026-12-04: GPU-8.9 covered.
+2026-12-04: GPU-8.10 covered.
+2026-12-04: GPU-9.1 covered.
