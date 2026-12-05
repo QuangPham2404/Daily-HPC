@@ -263,3 +263,8 @@
 2026-12-04: GPU-8.9 covered.
 2026-12-04: GPU-8.10 covered.
 2026-12-04: GPU-9.1 covered.
+2026-12-05: DIST-9.3 covered.
+2026-12-05: DIST-9.4 covered.
+2026-12-05: DIST-9.5 covered.
+2026-12-05: DIST-9.6 covered.
+2026-12-05: DIST-9.7 covered.
