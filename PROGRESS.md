@@ -268,3 +268,8 @@
 2026-12-05: DIST-9.5 covered.
 2026-12-05: DIST-9.6 covered.
 2026-12-05: DIST-9.7 covered.
+2026-12-08: DIST-9.8 covered.
+2026-12-08: DIST-9.9 covered.
+2026-12-08: DIST-9.10 covered.
+2026-12-08: DIST-9.11 covered.
+2026-12-08: DIST-10.1 covered.
