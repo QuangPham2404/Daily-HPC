@@ -273,3 +273,8 @@
 2026-12-08: DIST-9.10 covered.
 2026-12-08: DIST-9.11 covered.
 2026-12-08: DIST-10.1 covered.
+2026-12-09: HPL-7.6 covered.
+2026-12-09: HPL-7.7 covered.
+2026-12-09: HPL-7.8 covered.
+2026-12-09: HPL-8.1 covered.
+2026-12-09: HPL-8.2 covered.
