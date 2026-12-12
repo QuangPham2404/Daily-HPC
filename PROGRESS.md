@@ -283,3 +283,8 @@
 2026-12-10: PERF-8.3 covered.
 2026-12-10: PERF-8.4 covered.
 2026-12-10: PERF-8.5 covered.
+2026-12-12: DIST-10.2 covered.
+2026-12-12: DIST-10.3 covered.
+2026-12-12: DIST-10.4 covered.
+2026-12-12: DIST-10.5 covered.
+2026-12-12: DIST-10.6 covered.
