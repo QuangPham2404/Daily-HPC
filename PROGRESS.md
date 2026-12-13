@@ -288,3 +288,8 @@
 2026-12-12: DIST-10.4 covered.
 2026-12-12: DIST-10.5 covered.
 2026-12-12: DIST-10.6 covered.
+2026-12-13: SYS-2.8 covered.
+2026-12-13: SYS-3.1 covered.
+2026-12-13: SYS-3.2 covered.
+2026-12-13: SYS-3.3 covered.
+2026-12-13: SYS-3.4 covered.
