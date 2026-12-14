@@ -293,3 +293,8 @@
 2026-12-13: SYS-3.2 covered.
 2026-12-13: SYS-3.3 covered.
 2026-12-13: SYS-3.4 covered.
+2026-12-14: GPU-9.2 covered.
+2026-12-14: GPU-9.3 covered.
+2026-12-14: GPU-9.4 covered.
+2026-12-14: GPU-9.5 covered.
+2026-12-14: GPU-9.6 covered.
