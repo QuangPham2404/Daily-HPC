@@ -313,3 +313,7 @@
 2026-12-18: GPU-10.1 covered.
 2026-12-18: GPU-10.2 covered.
 2026-12-18: GPU-10.3 covered.
+2026-12-25: GPU-10.4 covered.
+2026-12-25: GPU-10.5 covered.
+2026-12-25: GPU-10.6 covered.
+2026-12-25: GPU-10.7 covered.
