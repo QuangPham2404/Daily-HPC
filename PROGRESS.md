@@ -317,3 +317,8 @@
 2026-12-25: GPU-10.5 covered.
 2026-12-25: GPU-10.6 covered.
 2026-12-25: GPU-10.7 covered.
+2026-12-30: HPL-8.8 covered.
+2026-12-30: HPL-8.9 covered.
+2026-12-30: HPL-8.10 covered.
+2026-12-30: HPL-9.1 covered.
+2026-12-30: HPL-9.2 covered.
